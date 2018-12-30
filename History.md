@@ -1,1 +1,2 @@
 - 2018-12-25 Sample011-Sample049 README.md 追加
+- 2018-12-27 Android/YaSample 改訂版のコード レッスン4, レッスン8追加 レッスン7 不具合あり
